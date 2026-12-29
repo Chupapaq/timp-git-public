@@ -1,0 +1,12 @@
+.idea/
+*.iml
+.idea/workspace.xml
+.idea/shelf/
+.DS_Store
+Thumbs.db
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
